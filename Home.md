@@ -1,1 +1,1 @@
-Welcome to the KADE wiki!
+Welcome to the KADE reference guide and user manual!
