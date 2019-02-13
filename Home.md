@@ -1,9 +1,9 @@
 <img style="float: left;" src="https://github.com/shawnbanasick/kade/blob/master/gifs/heroImage.png" height="125"/>  
 
 # Reference Guide &nbsp;&nbsp;&nbsp;_v1.0.0_
-Ken-Q Analysis brings the interactivity and convenience of the web to Q-methodology. It is a web application, so after the page has loaded there is no further communication with the server. All matrix calculations, factor rotations, and file downloads are processed in your browser. __Your data never leave your web browser.__ Therefore, the speed of the matrix calculations, table updates, and image displays will depend on the processing power of your computer. Analyzing smaller datasets will likely be quick and responsive, but when working with large datasets you may experience some delay.
+KADE is  
 
-### Link: [KADE Latest Release&nbsp;&nbsp;&nbsp; _v1.0.3_](https://github.com/shawnbanasick/kade/releases) 
+### Link: [KADE Latest Release&nbsp;&nbsp;&nbsp; _v1.0.0_](https://github.com/shawnbanasick/kade/releases) 
 
 <br><br>
 
