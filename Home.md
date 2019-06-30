@@ -7,7 +7,15 @@
 <br><br>
 
 ## Changelog 
-* 1.0.0 - (Febrary 18, 2019) initial release
+* 1.1.0 - (June 30, 2019)
+   * user-selectable distinguishing / consensus statement threshold levels
+   * interactive distinguishing statement list
+   * expanded options for auto-flagging factor loadings
+   * "Update available" in-app notification
+* 1.0.1 - (April 26, 2019)
+   * auto-flagging history fix
+   * attribution update
+* 1.0.0 - (February 18, 2019)  -  _initial release_
 
 <br><br>
 
