@@ -1,8 +1,8 @@
 <img style="float: left;" src="https://github.com/shawnbanasick/kade/blob/master/gifs/heroImage3.png" height="125"/>  
 
-# Reference Guide &nbsp;&nbsp;&nbsp;_v1.0.0_
+# Reference Guide &nbsp;&nbsp;&nbsp;_v1.1.0_
 
-### Link: [KADE Latest Release&nbsp;&nbsp;&nbsp; _v1.0.0_](https://github.com/shawnbanasick/kade/releases) 
+### Link: [KADE Latest Release&nbsp;&nbsp;&nbsp; _v1.1.0_](https://github.com/shawnbanasick/kade/releases) 
 
 <br><br>
 
